@@ -52,7 +52,7 @@ class DuressRestoreKeepsRealRegionTest {
     @Test
     fun `restore splices the decoy region instead of writing the whole container`() {
         val restore = body
-        val wholeFileWrite = restore.indexOf("AtomicVaultWriter.write(context, fileBytes)")
+        val wholeFileWrite = restore.indexOf("AtomicVaultWriter.writeReportingReplace(context, fileBytes)")
         assertTrue(
             wholeFileWrite >= 0,
             "restoreVaultFile no longer writes the container at all — this test is stale",
@@ -74,7 +74,7 @@ class DuressRestoreKeepsRealRegionTest {
     fun `the decoy branch returns before the whole-container write`() {
         val restore = body
         val duressReturn = restore.indexOf("return@withLock RestoreOutcome.OK")
-        val wholeFileWrite = restore.indexOf("AtomicVaultWriter.write(context, fileBytes)")
+        val wholeFileWrite = restore.indexOf("AtomicVaultWriter.writeReportingReplace(context, fileBytes)")
         assertTrue(
             duressReturn in 0 until wholeFileWrite,
             "the decoy path must return its own OK before the whole-container write is reached; " +

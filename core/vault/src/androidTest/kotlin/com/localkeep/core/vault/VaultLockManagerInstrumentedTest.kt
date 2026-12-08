@@ -1223,6 +1223,12 @@ class VaultLockManagerInstrumentedTest {
         File(context.filesDir, AtomicVaultWriter.BACKUP_FILE).delete()
         File(context.filesDir, AtomicVaultWriter.TEMP_FILE).delete()
         File(context.filesDir, DeviceKeyStore.FILE_NAME).delete()
+        // The failed-attempt backoff lives outside the vault files, in its own preferences, and survives them on purpose. Left
+        // between cases, a lockout one case armed was still running when the next began: on a fast run (2026-11-14, a warm
+        // build on a quiet machine) `masterUnlock_consumesPasswordAndPublishesRealVault` and
+        // `repeatedBiometricFailures_lockOutBiometricsOnly` met "too many failed attempts" before they had done anything, and
+        // passed on a slower run of the same code only because the lockout had expired by then.
+        PrefsThrottleStore(context).clear()
     }
 
     /**

@@ -12,14 +12,41 @@ class LkLeadingFadeAndStarTest {
 
     @Test
     fun `a scrolled value that outruns its well fades at the left as well`() {
-        assertTrue(lkLeadingFadeActive(clipped = true, everFocused = true))
+        assertTrue(lkLeadingFadeActive(clipped = true, everFocused = true, focused = false))
     }
 
     /** The controls: a value that fits, or one never scrolled, has nothing sliced at the left. */
     @Test
     fun `a value that fits or was never focused has no leading fade`() {
-        assertFalse(lkLeadingFadeActive(clipped = false, everFocused = true))
-        assertFalse(lkLeadingFadeActive(clipped = true, everFocused = false))
+        assertFalse(lkLeadingFadeActive(clipped = false, everFocused = true, focused = false))
+        assertFalse(lkLeadingFadeActive(clipped = true, everFocused = false, focused = false))
+    }
+
+    /**
+     * 2026-11-14: while the field holds focus the caret is on screen and the fade is an offscreen
+     * layer over the text *and* the caret, so a caret at the start dimmed. Focused means no fade.
+     * FAILS WITHOUT THE FIX: the leading fade ignored focus and read true here.
+     */
+    @Test
+    fun `a focused field has no leading fade even when clipped and scrolled`() {
+        assertFalse(lkLeadingFadeActive(clipped = true, everFocused = true, focused = true))
+    }
+
+    /** The trailing edge, same rule: faded only when clipped and not focused. */
+    @Test
+    fun `an unfocused clipped value fades at the right`() {
+        assertTrue(lkTrailingFadeActive(clipped = true, focused = false))
+    }
+
+    @Test
+    fun `a focused clipped value has no trailing fade, so the caret at its end is full strength`() {
+        assertFalse(lkTrailingFadeActive(clipped = true, focused = true))
+    }
+
+    @Test
+    fun `a value that fits has no trailing fade focused or not`() {
+        assertFalse(lkTrailingFadeActive(clipped = false, focused = false))
+        assertFalse(lkTrailingFadeActive(clipped = false, focused = true))
     }
 
     @Test

@@ -162,5 +162,5 @@
     <string name="backup_error_restore_corrupt">Esa copia instantánea está dañada, por lo que no se restauró. Pruebe con una más antigua.</string>
     <string name="backup_error_restore_newer_version">Esa copia instantánea fue escrita por una versión más reciente de LocalKeep. Actualice la aplicación para abrirla — no se cambió nada.</string>
     <string name="backup_error_generic">Algo salió mal. Inténtelo de nuevo.</string>
-    <string name="backup_error_kdf_needs_more_memory">Los ajustes de cifrado de esta caja fuerte necesitan más memoria de la que este dispositivo da a la aplicación mientras está abierta. No se cambió nada. En un teléfono con más memoria, redúzcalos en Ajustes › Copia de seguridad — después de eso también funcionará aquí.</string>
+    <string name="backup_error_kdf_needs_more_memory">Los ajustes de cifrado de esta caja fuerte necesitan más memoria de la que este dispositivo da a la aplicación mientras está abierta. No se cambió nada. En un teléfono con más memoria, redúzcalos en Ajustes › Caja fuerte y copia de seguridad — después de eso también funcionará aquí.</string>
 </resources>

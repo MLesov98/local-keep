@@ -1532,6 +1532,12 @@ internal fun backOutcome(
             // them, or the next database picked would show the previous one's key file as attached.
             keyFileName = null,
             error = null,
+            // A parse started on the password step holds `isWorking` until its own last state write,
+            // and cancelling it is what stops that write from ever running. Carried over, the flag
+            // left "Choose file" returning early and Back refused as a write in flight, with no parse
+            // left to cancel: the instructions step had no exit. A write in flight never reaches
+            // here (refused above), so the only `isWorking` this can clear is the cancelled parse's.
+            isWorking = if (parsing) false else current.isWorking,
         )
     }
     return BackOutcome.Leave(next, cancelParse)

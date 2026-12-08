@@ -362,19 +362,25 @@ fun LkTextField(
                 }
             }
             val clipped = lkValueOutrunsWell(singleLine, drawnWidthPx, contentWidthPx)
-            // The platform scrolls a single-line field to the caret and keeps that offset when focus
-            // leaves, and it does not say how far. Focus is the only signal this component has that
-            // the offset is not zero, so a field that has never held focus shows only the trailing
-            // fade (it is drawn from its start) and one that has also fades the leading edge, where
-            // the scroll slices a glyph. A caret parked back at the start of a focused field dims its
-            // first character a little; that is the price of not guessing the scroll position.
+            // No fade while the field holds focus (2026-11-14): both fades are offscreen `DstIn`
+            // layers around the whole text field, so they multiply the caret's pixels along with
+            // the text's. At the end of a long value the caret sat inside the trailing ramp and was
+            // nearly invisible while typing; parked at the start it was dimmed by the leading one.
+            // A focused field is being edited, and the caret at full strength matters more than a
+            // glyph cut cleanly at an edge, so focused means neither edge fades. Not focused, the
+            // original rule stands: the trailing fade while the value is clipped, and the leading
+            // one too once the field has ever held focus. The platform scrolls a single-line field
+            // to the caret and keeps that offset when focus leaves, and it does not say how far, so
+            // focus is the only signal this component has that the offset is not zero; a field that
+            // has never held focus shows only the trailing fade because it is drawn from its start.
+            // The price is paid while editing only: a glyph may be sliced at an edge there.
             val everFocused = rememberEverFocused(focused)
             Box(
                 Modifier
                     .weight(1f)
                     .onSizeChanged { contentWidthPx = it.width }
-                    .lkFadeLeadingEdge(lkLeadingFadeActive(clipped, everFocused))
-                    .lkFadeTrailingEdge(clipped),
+                    .lkFadeLeadingEdge(lkLeadingFadeActive(clipped, everFocused, focused))
+                    .lkFadeTrailingEdge(lkTrailingFadeActive(clipped, focused)),
                 contentAlignment = if (centerContent) Alignment.CenterStart else Alignment.TopStart,
             ) {
                 if (value.isEmpty() && placeholder.isNotEmpty()) {
@@ -570,8 +576,19 @@ internal fun rememberEverFocused(focused: Boolean): Boolean {
  * the left edge is the one sliced in half (a masked 24-character password showed a 1-2 px full-bright
  * sliver there, and kept it after focus moved on). A value that has never been focused is drawn from
  * its start and has nothing sliced at the left. See the call site for why focus stands in for scroll.
+ *
+ * Never while [focused], since 2026-11-14: the caret is live and the fade layer would dim it.
  */
-internal fun lkLeadingFadeActive(clipped: Boolean, everFocused: Boolean): Boolean = clipped && everFocused
+internal fun lkLeadingFadeActive(clipped: Boolean, everFocused: Boolean, focused: Boolean): Boolean =
+    clipped && everFocused && !focused
+
+/**
+ * Whether the trailing edge of a well fades: its value outruns it and the field is not being edited.
+ *
+ * While focused the caret may be at that edge, and the fade would dim it with the text (2026-11-14).
+ * See [lkLeadingFadeActive] for the leading edge, which follows the same sentence.
+ */
+internal fun lkTrailingFadeActive(clipped: Boolean, focused: Boolean): Boolean = clipped && !focused
 
 /** The mirror of [lkFadeTrailingEdge]: dissolves the left edge so a scrolled value does not start on half a glyph. */
 private fun Modifier.lkFadeLeadingEdge(active: Boolean): Modifier =

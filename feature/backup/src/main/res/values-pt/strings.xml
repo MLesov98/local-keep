@@ -162,5 +162,5 @@
     <string name="backup_error_restore_corrupt">Esse snapshot local está danificado, por isso não foi restaurado. Tente um mais antigo.</string>
     <string name="backup_error_restore_newer_version">Esse snapshot local foi gravado por uma versão mais recente do LocalKeep. Atualize o aplicativo para abri-lo — nada foi alterado.</string>
     <string name="backup_error_generic">Algo deu errado. Tente novamente.</string>
-    <string name="backup_error_kdf_needs_more_memory">As configurações de criptografia deste cofre precisam de mais memória do que este dispositivo dá ao aplicativo enquanto ele está aberto. Nada foi alterado. Em um telefone com mais memória, reduza-as em Configurações › Backup — depois disso, isso funcionará aqui também.</string>
+    <string name="backup_error_kdf_needs_more_memory">As configurações de criptografia deste cofre precisam de mais memória do que este dispositivo dá ao aplicativo enquanto ele está aberto. Nada foi alterado. Em um telefone com mais memória, reduza-as em Configurações › Cofre e backup — depois disso, isso funcionará aqui também.</string>
 </resources>

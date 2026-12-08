@@ -43,7 +43,7 @@
     <string name="files_attachments_remove_dialog_body">La copie chiffrée est retirée de ce coffre, puis effacée de cet appareil au prochain déverrouillage. Rien ne peut être annulé ici, mais un instantané ou une sauvegarde antérieure peut encore la contenir.</string>
     <string name="files_attachments_error_attach_failed">Impossible de joindre ce fichier. Il est peut-être trop volumineux, ou l\'application qui l\'a fourni ne l\'a plus.</string>
     <string name="files_attachments_error_unstrippable_image">Impossible de supprimer la localisation et les informations de l\'appareil photo de cette image\u00a0; elle n\'a pas été enregistrée. Reprenez-la avec l\'appareil photo réglé sur JPEG.</string>
-    <string name="files_attachments_reveal_unavailable">Cet appareil n\'a pas de verrouillage d\'écran\u00a0; LocalKeep ne peut donc pas vérifier que c\'est bien vous. Définissez un verrouillage d\'écran pour ouvrir ce fichier.</string>
+    <string name="files_attachments_reveal_unavailable">Cet appareil n\'a pas de verrouillage d\'écran\u00a0; LocalKeep ne peut donc pas vérifier que c\'est toujours vous. Définissez un verrouillage d\'écran pour ouvrir ce fichier.</string>
     <!-- Deliberately says what Android's backup does NOT carry. data_extraction_rules.xml and
          full_backup_content.xml both exclude blobs/, so a restored vault brings back every typed
          field of an Identity and none of its photographs. Never soften this into a claim that

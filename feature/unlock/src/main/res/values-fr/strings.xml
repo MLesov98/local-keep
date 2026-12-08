@@ -125,10 +125,10 @@
          each one is worded the way it is. Never merge these into one string. -->
     <string name="unlock_error_wrong_password">Mot de passe incorrect</string>
     <string name="unlock_error_biometric_unavailable">Le déverrouillage biométrique n\'est plus disponible. Votre mot de passe principal fonctionne toujours.</string>
-    <string name="unlock_error_vault_unreadable">Le fichier du coffre n\'a pas pu être lu. Votre mot de passe est probablement correct — vous pouvez restaurer une sauvegarde ici.</string>
-    <string name="unlock_error_vault_newer_version">Ce coffre a été sauvegardé par une version plus récente de LocalKeep. Mettez à jour l\'application pour l\'ouvrir — votre coffre est intact, et ne restaurez pas une sauvegarde plus ancienne par-dessus.</string>
+    <string name="unlock_error_vault_unreadable">Le fichier du coffre n\'a pas pu être lu. Votre mot de passe n\'est probablement pas en cause — vous pouvez restaurer une sauvegarde ici.</string>
+    <string name="unlock_error_vault_newer_version">Ce coffre a été enregistré par une version plus récente de LocalKeep. Mettez à jour l\'application pour l\'ouvrir — votre coffre est intact, et ne restaurez pas une sauvegarde plus ancienne par-dessus.</string>
     <string name="unlock_error_interrupted">L\'opération a trop duré et le coffre s\'est verrouillé à nouveau. Réessayez.</string>
-    <string name="unlock_error_needs_more_memory">Ce coffre nécessite plus de mémoire que ce que cet appareil autorise pour une application. Votre mot de passe n\'est pas en cause. Ouvrez-le sur un téléphone avec plus de mémoire, puis réduisez ses paramètres de chiffrement sous Paramètres › Sauvegarde — après cela, il s\'ouvrira aussi ici.</string>
+    <string name="unlock_error_needs_more_memory">Ce coffre nécessite plus de mémoire que ce que cet appareil autorise pour une application. Votre mot de passe n\'est pas en cause. Ouvrez-le sur un téléphone avec plus de mémoire, puis réduisez ses paramètres de chiffrement sous Paramètres › Coffre et sauvegarde — après cela, il s\'ouvrira aussi ici.</string>
     <!-- SECURITY-COPY: tier C -->
     <string name="unlock_error_memory_transient">LocalKeep manque de mémoire pour le moment. Votre mot de passe n\'est pas en cause. Fermez complètement l\'application — balayez-la — puis rouvrez-la.</string>
     <!-- ===== Pre-unlock restore (F34) =====

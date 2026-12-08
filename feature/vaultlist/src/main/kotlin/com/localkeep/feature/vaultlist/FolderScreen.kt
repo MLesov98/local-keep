@@ -1,6 +1,7 @@
 package com.localkeep.feature.vaultlist
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
@@ -60,6 +61,7 @@ import com.localkeep.core.ui.announce
 import com.localkeep.core.ui.labelled
 import com.localkeep.core.ui.lkTag
 import com.localkeep.core.ui.minTouchTarget
+import com.localkeep.core.ui.shellOverlayInset
 import com.localkeep.core.ui.theme.LkActionEmphasis
 import com.localkeep.core.ui.theme.LkDialog
 import com.localkeep.core.ui.theme.LkDialogAction
@@ -70,6 +72,7 @@ import com.localkeep.core.ui.theme.LkGroupRow
 import com.localkeep.core.ui.theme.LkIconButton
 import com.localkeep.core.ui.theme.LkIcons
 import com.localkeep.core.ui.theme.LkInlineError
+import com.localkeep.core.ui.theme.LkMotion
 import com.localkeep.core.ui.theme.LkPrimaryButton
 import com.localkeep.core.ui.theme.LkScreen
 import com.localkeep.core.ui.theme.LkScreenHeader
@@ -82,6 +85,7 @@ import com.localkeep.core.ui.theme.LkTheme
 import com.localkeep.core.ui.theme.lkEnter
 import com.localkeep.core.ui.theme.lkRise
 import com.localkeep.core.ui.theme.lkSurface
+import com.localkeep.core.ui.theme.lkTween
 import com.localkeep.core.ui.theme.rememberLkKeyboardUnpinsChrome
 import java.util.UUID
 
@@ -215,13 +219,22 @@ fun FolderScreen(
     // to be on this screen that is not about a folder already on it, and the field used to occupy the
     // top of the screen on every visit — including the visits that were only ever going to rename
     // something.
+    //
+    // Lifted over the shell's floating plate (the clipboard countdown, a notice), as the vault list's
+    // FAB and `LkActionScaffold` are: the plate floats above every screen and would otherwise sit on
+    // the button for as long as it is up (2026-11-14). Animated so the button moves with the plate.
+    // Only the pinned form takes it: unpinned, the action rides the list and the list scrolls.
+    val overlayLift by animateDpAsState(shellOverlayInset(), lkTween(LkMotion.Base), label = "folder-action-overlay-lift")
     val action: @Composable (Boolean) -> Unit = { pinned ->
         Column(
             Modifier
                 .fillMaxWidth()
                 .then(
                     if (pinned) {
-                        Modifier.padding(horizontal = LkFrame.screenHorizontal).padding(bottom = LkFrame.gutterPlain)
+                        Modifier
+                            .padding(horizontal = LkFrame.screenHorizontal)
+                            .padding(bottom = LkFrame.gutterPlain)
+                            .padding(bottom = overlayLift)
                     } else {
                         Modifier
                     },

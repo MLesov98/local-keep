@@ -46,7 +46,7 @@ class RestoreForgetsStaleRecoveryKitFlagTest {
     @Test
     fun `restore compares the recovery block it is replacing`() {
         val restore = body
-        val write = restore.indexOf("AtomicVaultWriter.write(context, fileBytes)")
+        val write = restore.indexOf("AtomicVaultWriter.writeReportingReplace(context, fileBytes)")
         assertTrue(write >= 0, "restoreVaultFile no longer writes the container — this test is stale")
         assertTrue(
             "VaultFileCodec.recoveryWrappedDek" in restore.substring(0, write),
@@ -59,7 +59,7 @@ class RestoreForgetsStaleRecoveryKitFlagTest {
     @Test
     fun `restore forgets a recovery-kit flag the snapshot invalidates`() {
         val restore = body
-        val write = restore.indexOf("AtomicVaultWriter.write(context, fileBytes)")
+        val write = restore.indexOf("AtomicVaultWriter.writeReportingReplace(context, fileBytes)")
         assertTrue(write >= 0, "restoreVaultFile no longer writes the container — this test is stale")
         assertTrue(
             "LocalKeepSettings.forgetRecoveryKitSaved(context)" in restore.substring(write),

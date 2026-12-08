@@ -159,5 +159,5 @@
     <string name="backup_error_restore_corrupt">Cet instantané est endommagé, il n\'a donc pas été restauré. Essayez-en un plus ancien.</string>
     <string name="backup_error_restore_newer_version">Cet instantané a été écrit par une version plus récente de LocalKeep. Mettez à jour l\'application pour l\'ouvrir — rien n\'a été modifié.</string>
     <string name="backup_error_generic">Une erreur s\'est produite. Veuillez réessayer.</string>
-    <string name="backup_error_kdf_needs_more_memory">Les paramètres de chiffrement de ce coffre nécessitent plus de mémoire que ce que cet appareil accorde à l\'application lorsqu\'elle est ouverte. Rien n\'a été modifié. Sur un téléphone avec plus de mémoire, réduisez-les sous Paramètres › Sauvegarde — après cela, cela fonctionnera aussi ici.</string>
+    <string name="backup_error_kdf_needs_more_memory">Les paramètres de chiffrement de ce coffre nécessitent plus de mémoire que ce que cet appareil accorde à l\'application lorsqu\'elle est ouverte. Rien n\'a été modifié. Sur un téléphone avec plus de mémoire, réduisez-les sous Paramètres › Coffre et sauvegarde — après cela, cela fonctionnera aussi ici.</string>
 </resources>

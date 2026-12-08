@@ -126,9 +126,9 @@
     <string name="unlock_error_wrong_password">Falsches Passwort</string>
     <string name="unlock_error_biometric_unavailable">Das biometrische Entsperren ist nicht mehr verfügbar. Ihr Master-Passwort funktioniert weiterhin.</string>
     <string name="unlock_error_vault_unreadable">Die Tresor-Datei konnte nicht gelesen werden. Ihr Passwort ist wahrscheinlich in Ordnung — Sie können hier eine Sicherung wiederherstellen.</string>
-    <string name="unlock_error_vault_newer_version">Dieser Tresor wurde von einer neueren Version von LocalKeep gespeichert. Aktualisieren Sie die App, um ihn zu öffnen — Ihr Tresor ist in Ordnung, und überschreiben Sie ihn nicht, indem Sie eine ältere Sicherung wiederherstellen.</string>
+    <string name="unlock_error_vault_newer_version">Dieser Tresor wurde von einer neueren Version von LocalKeep gespeichert. Aktualisieren Sie die App, um ihn zu öffnen — Ihr Tresor ist in Ordnung. Überschreiben Sie ihn nicht durch das Wiederherstellen einer älteren Sicherung.</string>
     <string name="unlock_error_interrupted">Der Vorgang hat zu lange gedauert, sodass sich der Tresor erneut gesperrt hat. Versuchen Sie es erneut.</string>
-    <string name="unlock_error_needs_more_memory">Dieser Tresor benötigt mehr Arbeitsspeicher, als dieses Gerät einer App erlaubt. Ihr Passwort ist in Ordnung. Öffnen Sie ihn auf einem Telefon mit mehr Arbeitsspeicher und senken Sie dann seine Verschlüsselungseinstellungen unter Einstellungen › Sicherung — danach öffnet er sich auch hier.</string>
+    <string name="unlock_error_needs_more_memory">Dieser Tresor benötigt mehr Arbeitsspeicher, als dieses Gerät einer App erlaubt. Ihr Passwort ist in Ordnung. Öffnen Sie ihn auf einem Telefon mit mehr Arbeitsspeicher und senken Sie dann seine Verschlüsselungseinstellungen unter Einstellungen › Tresor &amp; Sicherung — danach öffnet er sich auch hier.</string>
     <!-- SECURITY-COPY: tier C -->
     <string name="unlock_error_memory_transient">LocalKeep hat gerade zu wenig Arbeitsspeicher. Ihr Passwort ist in Ordnung. Schließen Sie die App vollständig — wischen Sie sie weg — und öffnen Sie sie erneut.</string>
     <!-- ===== Pre-unlock restore (F34) =====

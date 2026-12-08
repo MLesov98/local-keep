@@ -159,5 +159,5 @@
     <string name="backup_error_restore_corrupt">Dieser Schnappschuss ist beschädigt und wurde daher nicht wiederhergestellt. Versuchen Sie einen älteren.</string>
     <string name="backup_error_restore_newer_version">Dieser Schnappschuss wurde von einer neueren Version von LocalKeep geschrieben. Aktualisieren Sie die App, um ihn zu öffnen — es wurde nichts geändert.</string>
     <string name="backup_error_generic">Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.</string>
-    <string name="backup_error_kdf_needs_more_memory">Die Verschlüsselungseinstellungen dieses Tresors benötigen mehr Arbeitsspeicher, als dieses Gerät der geöffneten App gibt. Nichts wurde geändert. Senken Sie sie auf einem Telefon mit mehr Arbeitsspeicher unter Einstellungen › Sicherung — danach funktioniert es auch hier.</string>
+    <string name="backup_error_kdf_needs_more_memory">Die Verschlüsselungseinstellungen dieses Tresors benötigen mehr Arbeitsspeicher, als dieses Gerät der geöffneten App gibt. Nichts wurde geändert. Senken Sie sie auf einem Telefon mit mehr Arbeitsspeicher unter Einstellungen › Tresor &amp; Sicherung — danach funktioniert es auch hier.</string>
 </resources>

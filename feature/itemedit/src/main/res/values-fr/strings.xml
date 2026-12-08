@@ -549,7 +549,7 @@
     <string name="itemedit_phrase_hint_one">Une correspondance</string>
     <string name="itemedit_phrase_hint_none">Aucune correspondance</string>
     <string name="itemedit_phrase_hint_four">Quatre lettres suffisent</string>
-    <string name="itemedit_phrase_banner_incomplete_title">%1$d mots sur %2$d</string>
+    <string name="itemedit_phrase_banner_incomplete_title">Mots : %1$d sur %2$d</string>
     <string name="itemedit_phrase_banner_incomplete_body">Rien n\'est vérifié tant que le dernier mot n\'est pas saisi — la somme de contrôle porte sur la phrase entière.</string>
     <string name="itemedit_phrase_banner_badword_title">L\'emplacement %1$d n\'est pas un mot BIP-39</string>
     <string name="itemedit_phrase_banner_badword_body">Une note l\'aurait conservé. La restauration serait le premier moment où vous le découvririez.</string>

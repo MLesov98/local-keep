@@ -128,7 +128,7 @@
     <string name="unlock_error_vault_unreadable">No se pudo leer el archivo de la caja fuerte. Su contraseña probablemente esté bien — puede restaurar una copia de seguridad desde aquí.</string>
     <string name="unlock_error_vault_newer_version">Esta caja fuerte fue guardada por una versión más reciente de LocalKeep. Actualice la aplicación para abrirla — su caja fuerte está bien, y no restaure una copia de seguridad anterior sobre ella.</string>
     <string name="unlock_error_interrupted">La operación tomó tanto tiempo que la caja fuerte se volvió a bloquear. Intente de nuevo.</string>
-    <string name="unlock_error_needs_more_memory">Esta caja fuerte necesita más memoria de la que este dispositivo permite a una aplicación. Su contraseña está bien. Ábrala en un teléfono con más memoria, luego reduzca sus ajustes de cifrado en Ajustes › Copia de seguridad — después de eso también se abrirá aquí.</string>
+    <string name="unlock_error_needs_more_memory">Esta caja fuerte necesita más memoria de la que este dispositivo permite a una aplicación. Su contraseña está bien. Ábrala en un teléfono con más memoria, luego reduzca los ajustes de cifrado de la caja fuerte en Ajustes › Caja fuerte y copia de seguridad — después de eso también se abrirá aquí.</string>
     <!-- SECURITY-COPY: tier C -->
     <string name="unlock_error_memory_transient">LocalKeep no tiene suficiente memoria en este momento. Su contraseña está bien. Cierre la aplicación por completo — deslícela para cerrarla — y ábrala de nuevo.</string>
     <!-- ===== Pre-unlock restore (F34) =====

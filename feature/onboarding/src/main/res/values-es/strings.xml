@@ -64,11 +64,11 @@
     <string name="onboarding_biometric_enabled_notice">Desbloqueo biométrico activado. Su contraseña maestra sigue funcionando.</string>
     <string name="onboarding_biometric_enable_failed">El desbloqueo biométrico no se activó. Puede activarlo más tarde en Ajustes.</string>
     <string name="onboarding_biometric_skip_no_lock">El desbloqueo biométrico necesita un bloqueo de pantalla del dispositivo. Agregue un PIN, patrón o contraseña en los ajustes del sistema, luego actívelo desde los ajustes de LocalKeep.</string>
-    <string name="onboarding_biometric_skip_no_sensor">Este dispositivo no tiene ningún sensor biométrico fuerte registrado, por lo que el desbloqueo biométrico no está disponible. Su contraseña maestra sigue funcionando.</string>
+    <string name="onboarding_biometric_skip_no_sensor">Este dispositivo no tiene ningún sensor biométrico registrado, por lo que el desbloqueo biométrico no está disponible. Su contraseña maestra sigue funcionando.</string>
 
     <!-- Recovery Kit step, embedded in first-run onboarding. All SECURITY-COPY: tier B. -->
     <string name="onboarding_recovery_title">Su Kit de recuperación</string>
-    <string name="onboarding_recovery_body">Estas 24 palabras son la única forma de volver a su caja fuerte si olvida su contraseña maestra — no se puede restablecer, porque nadie más que usted tiene la clave que la abre.\n\nCualquiera con estas palabras puede abrir la caja fuerte real.</string>
+    <string name="onboarding_recovery_body">Estas 24 palabras son la única forma de volver a su caja fuerte si olvida su contraseña maestra — no se puede restablecer, porque nadie más que usted tiene la clave de cifrado que abre su caja fuerte.\n\nCualquiera con estas palabras puede abrir su caja fuerte.</string>
     <!-- Accessibility label for the Continue button while it is disabled, since a screen reader
          gets neither the visual dimming nor the adjacency to the consent row above it. -->
     <string name="onboarding_recovery_continue_disabled_label">Continuar, disponible cuando guarde su Kit de recuperación</string>
@@ -94,7 +94,7 @@
     <string name="onboarding_recovery_pdf_title">Kit de recuperación de LocalKeep</string>
     <string name="onboarding_recovery_pdf_warning_line1">Estas 24 palabras son la ÚNICA forma de volver a su caja fuerte si olvida su contraseña maestra.</string>
     <string name="onboarding_recovery_pdf_warning_line2">LocalKeep no puede restablecerla por usted — nadie más que usted tiene la clave que la abre, y LocalKeep no tiene ningún servidor al que enviar su caja fuerte.</string>
-    <string name="onboarding_recovery_pdf_warning_line3">Cualquiera que tenga estas palabras puede abrir su caja fuerte real. Guarde esta página como si fuera dinero en efectivo.</string>
+    <string name="onboarding_recovery_pdf_warning_line3">Cualquiera que tenga estas palabras puede abrir su caja fuerte. Guarde esta página como si fuera dinero en efectivo.</string>
     <!-- %1$s is today's date, ISO-formatted. -->
     <string name="onboarding_recovery_pdf_footer">Generado %1$s · conserve esto en papel, sin conexión, en un lugar al que solo usted pueda acceder.</string>
 
@@ -151,7 +151,7 @@
     <string name="onboarding_recoverykit_gate_biometric_subtitle">Confirme para crear un Kit de recuperación</string>
     <string name="onboarding_recoverykit_gate_submit">Continuar</string>
     <string name="onboarding_recoverykit_gate_error_password">Esa no es la contraseña de esta caja fuerte.</string>
-    <string name="onboarding_recoverykit_gate_error_memory">Los ajustes de cifrado de esta caja fuerte necesitan más memoria de la que este dispositivo da a la aplicación mientras está abierta. No se cambió nada. En un teléfono con más memoria, redúzcalos en Ajustes › Copia de seguridad — después de eso también funcionará aquí.</string>
+    <string name="onboarding_recoverykit_gate_error_memory">Los ajustes de cifrado de esta caja fuerte necesitan más memoria de la que este dispositivo da a la aplicación mientras está abierta. No se cambió nada. En un teléfono con más memoria, redúzcalos en Ajustes › Caja fuerte y copia de seguridad — después de eso también funcionará aquí.</string>
     <string name="onboarding_recoverykit_gate_error_session_ended">La caja fuerte se bloqueó antes de terminar. Desbloquéela e inténtelo de nuevo.</string>
     <plurals name="onboarding_recoverykit_gate_error_throttled">
         <item quantity="one">Demasiados intentos. Intente de nuevo en %1$d segundo.</item>

@@ -64,11 +64,11 @@
     <string name="onboarding_biometric_enabled_notice">Déverrouillage biométrique activé. Votre mot de passe principal fonctionne toujours.</string>
     <string name="onboarding_biometric_enable_failed">Le déverrouillage biométrique n\'a pas été activé. Vous pourrez l\'activer plus tard dans les Paramètres.</string>
     <string name="onboarding_biometric_skip_no_lock">Le déverrouillage biométrique nécessite un verrouillage d\'écran de l\'appareil. Ajoutez un code PIN, un schéma ou un mot de passe dans les paramètres système, puis activez-le depuis les paramètres de LocalKeep.</string>
-    <string name="onboarding_biometric_skip_no_sensor">Cet appareil n\'a aucun capteur biométrique fort enregistré, donc le déverrouillage biométrique n\'est pas disponible. Votre mot de passe principal fonctionne toujours.</string>
+    <string name="onboarding_biometric_skip_no_sensor">Cet appareil n\'a aucun capteur biométrique enregistré, donc le déverrouillage biométrique n\'est pas disponible. Votre mot de passe principal fonctionne toujours.</string>
 
     <!-- Recovery Kit step, embedded in first-run onboarding. All SECURITY-COPY: tier B. -->
     <string name="onboarding_recovery_title">Votre Kit de récupération</string>
-    <string name="onboarding_recovery_body">Ces 24 mots sont le seul moyen de revenir dans votre coffre si vous oubliez votre mot de passe principal — il ne peut pas être réinitialisé, car personne d\'autre que vous ne détient la clé qui l\'ouvre.\n\nQuiconque possède ces mots peut ouvrir le vrai coffre.</string>
+    <string name="onboarding_recovery_body">Ces 24 mots sont le seul moyen de revenir dans votre coffre si vous oubliez votre mot de passe principal — il ne peut pas être réinitialisé, car personne d\'autre que vous ne détient la clé qui l\'ouvre.\n\nQuiconque possède ces mots peut ouvrir votre coffre.</string>
     <!-- Accessibility label for the Continue button while it is disabled, since a screen reader
          gets neither the visual dimming nor the adjacency to the consent row above it. -->
     <string name="onboarding_recovery_continue_disabled_label">Continuer, disponible dès que vous enregistrez votre Kit de récupération</string>
@@ -94,7 +94,7 @@
     <string name="onboarding_recovery_pdf_title">Kit de récupération LocalKeep</string>
     <string name="onboarding_recovery_pdf_warning_line1">Ces 24 mots sont le SEUL moyen de revenir dans votre coffre si vous oubliez votre mot de passe principal.</string>
     <string name="onboarding_recovery_pdf_warning_line2">LocalKeep ne peut pas le réinitialiser pour vous — personne d\'autre que vous ne détient la clé qui l\'ouvre, et LocalKeep n\'a aucun serveur auquel envoyer votre coffre.</string>
-    <string name="onboarding_recovery_pdf_warning_line3">Quiconque possède ces mots peut ouvrir votre vrai coffre. Conservez cette page comme de l\'argent liquide.</string>
+    <string name="onboarding_recovery_pdf_warning_line3">Quiconque possède ces mots peut ouvrir votre coffre. Conservez cette page comme de l\'argent liquide.</string>
     <!-- %1$s is today's date, ISO-formatted. -->
     <string name="onboarding_recovery_pdf_footer">Généré le %1$s · conservez ceci sur papier, hors ligne, à un endroit que vous seul pouvez atteindre.</string>
 
@@ -123,7 +123,7 @@
     <!-- Done step. -->
     <string name="onboarding_done_title">Tout est prêt</string>
     <!-- SECURITY-COPY: tier B. Recovery-kit-saved confirmation. -->
-    <string name="onboarding_done_body_recovery_saved">Votre coffre est chiffré sur cet appareil.\n\nConservez votre Kit de récupération dans un endroit sûr et hors ligne — c\'est le seul moyen d\'y revenir si vous oubliez votre mot de passe principal.</string>
+    <string name="onboarding_done_body_recovery_saved">Votre coffre est chiffré sur cet appareil.\n\nConservez votre Kit de récupération dans un endroit sûr et hors ligne — c\'est le seul moyen de rouvrir votre coffre si vous oubliez votre mot de passe principal.</string>
     <!-- SECURITY-COPY: tier B. Warns the user has no Recovery Kit yet. -->
     <string name="onboarding_done_body_recovery_missing">Votre coffre est chiffré sur cet appareil.\n\nVous n\'avez pas encore de Kit de récupération, donc pour l\'instant votre mot de passe principal est le seul moyen d\'entrer — oubliez-le et le coffre est perdu.\n\nParamètres → Kit de récupération en crée un quand vous voulez.</string>
     <string name="onboarding_done_open_vault_cta">Ouvrir mon coffre</string>
@@ -151,14 +151,14 @@
     <string name="onboarding_recoverykit_gate_biometric_subtitle">Confirmez pour créer un Kit de récupération</string>
     <string name="onboarding_recoverykit_gate_submit">Continuer</string>
     <string name="onboarding_recoverykit_gate_error_password">Ce n\'est pas le mot de passe de ce coffre.</string>
-    <string name="onboarding_recoverykit_gate_error_memory">Les paramètres de chiffrement de ce coffre nécessitent plus de mémoire que ce que cet appareil accorde à l\'application lorsqu\'elle est ouverte. Rien n\'a été modifié. Sur un téléphone avec plus de mémoire, réduisez-les sous Paramètres › Sauvegarde — après cela, cela fonctionnera aussi ici.</string>
+    <string name="onboarding_recoverykit_gate_error_memory">Les paramètres de chiffrement de ce coffre nécessitent plus de mémoire que ce que cet appareil accorde à l\'application lorsqu\'elle est ouverte. Rien n\'a été modifié. Sur un téléphone avec plus de mémoire, réduisez-les sous Paramètres › Coffre et sauvegarde — après cela, cela fonctionnera aussi ici.</string>
     <string name="onboarding_recoverykit_gate_error_session_ended">Le coffre s\'est verrouillé avant la fin de l\'opération. Déverrouillez-le et réessayez.</string>
     <plurals name="onboarding_recoverykit_gate_error_throttled">
         <item quantity="one">Trop de tentatives. Réessayez dans %1$d seconde.</item>
         <item quantity="other">Trop de tentatives. Réessayez dans %1$d secondes.</item>
     </plurals>
     <string name="onboarding_recoverykit_title">Kit de récupération</string>
-    <string name="onboarding_recoverykit_subtitle">Le seul moyen d\'y revenir si vous oubliez votre mot de passe principal</string>
+    <string name="onboarding_recoverykit_subtitle">Le seul moyen de rouvrir votre coffre si vous oubliez votre mot de passe principal</string>
     <string name="onboarding_recoverykit_back_label">Retour</string>
     <string name="onboarding_recoverykit_empty_body">Un Kit de récupération est composé de 24 mots qui ouvrent ce coffre sans le mot de passe principal. Il n\'y a pas de réinitialisation ni de compte, c\'est donc la seule voie de retour.\n\nEn créer un remplace tout kit que vous possédez déjà. Faites-le si vous n\'en avez jamais enregistré, si vous l\'avez perdu, ou si vous avez changé votre mot de passe principal depuis — cela change la clé pour laquelle l\'ancien kit a été créé, et l\'application le révoque plutôt que de vous laisser avec une page qui échoue au moment où vous en avez besoin.</string>
     <string name="onboarding_recoverykit_working">Traitement en cours…</string>

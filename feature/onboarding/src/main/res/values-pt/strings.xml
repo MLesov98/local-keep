@@ -64,11 +64,11 @@
     <string name="onboarding_biometric_enabled_notice">Desbloqueio biométrico ativado. Sua senha mestra continua funcionando.</string>
     <string name="onboarding_biometric_enable_failed">O desbloqueio biométrico não foi ativado. Você pode ativá-lo depois em Configurações.</string>
     <string name="onboarding_biometric_skip_no_lock">O desbloqueio biométrico precisa de um bloqueio de tela do dispositivo. Adicione um PIN, padrão ou senha nas configurações do sistema e ative-o nas configurações do LocalKeep.</string>
-    <string name="onboarding_biometric_skip_no_sensor">Este dispositivo não possui nenhum sensor biométrico forte registrado, portanto o desbloqueio biométrico não está disponível. Sua senha mestra continua funcionando.</string>
+    <string name="onboarding_biometric_skip_no_sensor">Este dispositivo não possui nenhum sensor biométrico registrado, portanto o desbloqueio biométrico não está disponível. Sua senha mestra continua funcionando.</string>
 
     <!-- Recovery Kit step, embedded in first-run onboarding. All SECURITY-COPY: tier B. -->
     <string name="onboarding_recovery_title">Seu Kit de recuperação</string>
-    <string name="onboarding_recovery_body">Estas 24 palavras são a única maneira de voltar ao seu cofre se você esquecer sua senha mestra — ela não pode ser redefinida, porque ninguém além de você possui a chave que o abre.\n\nQualquer pessoa com estas palavras pode abrir o cofre real.</string>
+    <string name="onboarding_recovery_body">Estas 24 palavras são a única maneira de voltar ao seu cofre se você esquecer sua senha mestra — ela não pode ser redefinida, porque ninguém além de você possui a chave que o abre.\n\nQualquer pessoa com estas palavras pode abrir seu cofre.</string>
     <!-- Accessibility label for the Continue button while it is disabled, since a screen reader
          gets neither the visual dimming nor the adjacency to the consent row above it. -->
     <string name="onboarding_recovery_continue_disabled_label">Continuar, disponível assim que você salvar seu Kit de recuperação</string>
@@ -94,7 +94,7 @@
     <string name="onboarding_recovery_pdf_title">Kit de recuperação do LocalKeep</string>
     <string name="onboarding_recovery_pdf_warning_line1">Estas 24 palavras são a ÚNICA maneira de voltar ao seu cofre se você esquecer sua senha mestra.</string>
     <string name="onboarding_recovery_pdf_warning_line2">O LocalKeep não pode redefini-la para você — somente você detém a chave que o abre, e o LocalKeep não tem nenhum servidor para onde enviar seu cofre.</string>
-    <string name="onboarding_recovery_pdf_warning_line3">Qualquer pessoa que possuir estas palavras pode abrir seu cofre real. Guarde esta página como dinheiro.</string>
+    <string name="onboarding_recovery_pdf_warning_line3">Qualquer pessoa que possuir estas palavras pode abrir seu cofre. Guarde esta página como se fosse dinheiro.</string>
     <!-- %1$s is today's date, ISO-formatted. -->
     <string name="onboarding_recovery_pdf_footer">Gerado %1$s · mantenha isso em papel, offline, em algum lugar que só você possa alcançar.</string>
 
@@ -151,7 +151,7 @@
     <string name="onboarding_recoverykit_gate_biometric_subtitle">Confirme para criar um Kit de recuperação</string>
     <string name="onboarding_recoverykit_gate_submit">Continuar</string>
     <string name="onboarding_recoverykit_gate_error_password">Essa não é a senha deste cofre.</string>
-    <string name="onboarding_recoverykit_gate_error_memory">As configurações de criptografia deste cofre precisam de mais memória do que este dispositivo dá ao aplicativo enquanto ele está aberto. Nada foi alterado. Em um telefone com mais memória, reduza-as em Configurações › Backup — depois disso, isso funcionará aqui também.</string>
+    <string name="onboarding_recoverykit_gate_error_memory">As configurações de criptografia deste cofre precisam de mais memória do que este dispositivo dá ao aplicativo enquanto ele está aberto. Nada foi alterado. Em um telefone com mais memória, reduza-as em Configurações › Cofre e backup — depois disso, isso funcionará aqui também.</string>
     <string name="onboarding_recoverykit_gate_error_session_ended">O cofre foi bloqueado antes de concluir. Desbloqueie-o e tente novamente.</string>
     <plurals name="onboarding_recoverykit_gate_error_throttled">
         <item quantity="one">Muitas tentativas. Tente novamente em %1$d segundo.</item>
@@ -161,7 +161,7 @@
     <string name="onboarding_recoverykit_title">Kit de recuperação</string>
     <string name="onboarding_recoverykit_subtitle">A única maneira de voltar se você esquecer sua senha mestra</string>
     <string name="onboarding_recoverykit_back_label">Voltar</string>
-    <string name="onboarding_recoverykit_empty_body">Um Kit de recuperação é composto por 24 palavras que abrem este cofre sem a senha mestra. Não há redefinição e nenhuma conta, então é a única rota de volta.\n\nCriar um substitui qualquer kit que você já tenha. Faça isso se nunca salvou um, se o perdeu, ou se mudou sua senha mestra desde então — isso rotaciona a chave para a qual o kit antigo foi criado, e o aplicativo o revoga em vez de deixá-lo com uma página que falha no momento em que você precisa dela.</string>
+    <string name="onboarding_recoverykit_empty_body">Um Kit de recuperação é composto por 24 palavras que abrem este cofre sem a senha mestra. Não há redefinição e nenhuma conta, então é a única rota de volta.\n\nCriar um substitui qualquer kit que você já tenha. Faça isso se nunca salvou um, se o perdeu, ou se mudou sua senha mestra desde então — isso rotaciona a chave para a qual o kit antigo foi criado, e o aplicativo o revoga em vez de deixar você com uma página que falha no momento em que você precisa dela.</string>
     <string name="onboarding_recoverykit_working">Processando…</string>
     <string name="onboarding_recoverykit_create_cta">Criar um Kit de recuperação</string>
     <string name="onboarding_recoverykit_done_cta">Concluído</string>

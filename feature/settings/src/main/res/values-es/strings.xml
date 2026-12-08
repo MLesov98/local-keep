@@ -289,7 +289,7 @@
     <string name="settings_message_biometric_disabled">Desbloqueo biométrico desactivado</string>
     <!-- Only for a failure nothing is known about. -->
     <string name="settings_error_generic">Eso no funcionó. Intente de nuevo.</string>
-    <string name="settings_error_kdf_needs_more_memory">Los ajustes de cifrado de esta caja fuerte necesitan más memoria de la que este dispositivo da a la aplicación mientras está abierta. No se cambió nada. En un teléfono con más memoria, redúzcalos en Ajustes › Copia de seguridad — después de eso también funcionará aquí.</string>
+    <string name="settings_error_kdf_needs_more_memory">Los ajustes de cifrado de esta caja fuerte necesitan más memoria de la que este dispositivo da a la aplicación mientras está abierta. No se cambió nada. En un teléfono con más memoria, redúzcalos en Ajustes › Caja fuerte y copia de seguridad — después de eso también funcionará aquí.</string>
     <!-- SECURITY-COPY: tier F. The throttle shared with unlock. -->
     <plurals name="settings_error_retry_after">
         <item quantity="one">Demasiados intentos. Intente de nuevo en %1$d segundo.</item>

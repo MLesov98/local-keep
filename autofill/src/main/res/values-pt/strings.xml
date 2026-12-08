@@ -14,9 +14,9 @@
          that appears inside another app's window with no vault UI on screen to contradict it.
          See the Kotlin comments in AuthPromptMessage.kt for why each is worded as it is. -->
     <!-- SECURITY-COPY: tier C -->
-    <string name="autofill_auth_error_vault_unreadable">O arquivo do cofre não pôde ser lido. Sua senha provavelmente está certa — abra o LocalKeep e tente restaurar um backup.</string>
+    <string name="autofill_auth_error_vault_unreadable">O arquivo do cofre não pôde ser lido. Sua senha provavelmente não é o problema — abra o LocalKeep e tente restaurar um backup.</string>
     <!-- SECURITY-COPY: tier C -->
-    <string name="autofill_auth_error_vault_newer_version">Este cofre precisa de uma versão mais nova do LocalKeep. Abra o app para atualizar.</string>
+    <string name="autofill_auth_error_vault_newer_version">Este cofre precisa de uma versão mais nova do LocalKeep. Abra o aplicativo para atualizar.</string>
     <!-- SECURITY-COPY: tier C -->
     <string name="autofill_auth_error_interrupted">Demorou tanto que o cofre se bloqueou novamente. Tente novamente.</string>
     <!-- SECURITY-COPY: tier C -->

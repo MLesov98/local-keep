@@ -96,6 +96,29 @@ class ImportPreviewDiscardGuardTest {
         assertEquals(true, leave.cancelParse)
     }
 
+    /**
+     * Backing out of a running parse must not carry the parse's `isWorking` onto the step it lands on.
+     *
+     * A KDBX parse started from the password step holds `isWorking = true` for its whole life, and
+     * the only thing that ever cleared it was the parse's own last state write. Cancelling the parse
+     * is exactly what stops that write from running (see `cancelParseThenDiscard`), so the flag
+     * arrived on the instructions step still set: "Choose file" returns early on it, and Back is
+     * refused as a write in flight because no parse is running any more. The wizard had no way out
+     * short of leaving the screen. Found 2026-11-14 while porting this file's cases to iOS, which
+     * had copied the same line.
+     */
+    @Test
+    fun `backing out of a running parse does not strand the instructions step`() {
+        val parsingPassword = ImportUiState(step = ImportUiState.Step.PASSWORD, isWorking = true)
+        val leave = assertIs<BackOutcome.Leave>(
+            backOutcome(parsingPassword, parsing = true, discardConfirmed = false),
+        )
+        assertEquals(ImportUiState.Step.INSTRUCTIONS, leave.next.step)
+        assertEquals(false, leave.next.isWorking, "the cancelled parse will never clear the flag it set")
+        // What the user does next: with the parse gone, Back from the instructions must be let through.
+        assertIs<BackOutcome.Leave>(backOutcome(leave.next, parsing = false, discardConfirmed = false))
+    }
+
     /** An empty preview has nothing to lose, so it leaves without a question. */
     @Test
     fun `an empty preview leaves without asking`() {

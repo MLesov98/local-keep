@@ -283,7 +283,7 @@
     <string name="settings_message_biometric_disabled">Biometrisches Entsperren deaktiviert</string>
     <!-- Only for a failure nothing is known about. -->
     <string name="settings_error_generic">Das hat nicht geklappt. Versuchen Sie es erneut.</string>
-    <string name="settings_error_kdf_needs_more_memory">Die Verschlüsselungseinstellungen dieses Tresors benötigen mehr Arbeitsspeicher, als dieses Gerät der geöffneten App gibt. Nichts wurde geändert. Senken Sie sie auf einem Telefon mit mehr Arbeitsspeicher unter Einstellungen › Sicherung — danach funktioniert es auch hier.</string>
+    <string name="settings_error_kdf_needs_more_memory">Die Verschlüsselungseinstellungen dieses Tresors benötigen mehr Arbeitsspeicher, als dieses Gerät der geöffneten App gibt. Nichts wurde geändert. Senken Sie sie auf einem Telefon mit mehr Arbeitsspeicher unter Einstellungen › Tresor &amp; Sicherung — danach funktioniert es auch hier.</string>
     <!-- SECURITY-COPY: tier F. The throttle shared with unlock. -->
     <plurals name="settings_error_retry_after">
         <item quantity="one">Zu viele Versuche. Versuchen Sie es in %1$d Sekunde erneut.</item>

@@ -125,10 +125,10 @@
          each one is worded the way it is. Never merge these into one string. -->
     <string name="unlock_error_wrong_password">Senha incorreta</string>
     <string name="unlock_error_biometric_unavailable">O desbloqueio biométrico não está mais disponível. Sua senha mestra ainda funciona.</string>
-    <string name="unlock_error_vault_unreadable">O arquivo do cofre não pôde ser lido. Sua senha provavelmente está correta — você pode restaurar um backup aqui.</string>
+    <string name="unlock_error_vault_unreadable">O arquivo do cofre não pôde ser lido. Sua senha provavelmente não é o problema — você pode restaurar um backup aqui.</string>
     <string name="unlock_error_vault_newer_version">Este cofre foi salvo por uma versão mais recente do LocalKeep. Atualize o aplicativo para abri-lo — seu cofre está intacto, e não restaure um backup antigo sobre ele.</string>
     <string name="unlock_error_interrupted">Demorou tanto que o cofre se bloqueou novamente. Tente novamente.</string>
-    <string name="unlock_error_needs_more_memory">Este cofre precisa de mais memória do que este dispositivo permite a um aplicativo. Sua senha não é o problema. Abra-o em um telefone com mais memória e reduza suas configurações de criptografia em Configurações › Backup — depois disso, ele abrirá aqui também.</string>
+    <string name="unlock_error_needs_more_memory">Este cofre precisa de mais memória do que este dispositivo permite a um aplicativo. Sua senha não é o problema. Abra-o em um telefone com mais memória e, em seguida, reduza as configurações de criptografia do cofre em Configurações › Cofre e backup — depois disso, ele abrirá aqui também.</string>
     <!-- SECURITY-COPY: tier C -->
     <string name="unlock_error_memory_transient">O LocalKeep está com pouca memória no momento. Sua senha não é o problema. Feche o aplicativo completamente — deslize para fechá-lo — e abra novamente.</string>
     <!-- ===== Pre-unlock restore (F34) =====

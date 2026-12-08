@@ -71,7 +71,8 @@ class LkValueOutrunsWellTest {
             "the well measures the raw value rather than the bullets it draws",
         )
         assertTrue(".onSizeChanged { contentWidthPx = it.width }" in fields)
-        assertTrue(".lkFadeTrailingEdge(clipped)" in fields)
+        assertTrue(".lkFadeTrailingEdge(lkTrailingFadeActive(clipped, focused))" in fields)
+        assertTrue(".lkFadeLeadingEdge(lkLeadingFadeActive(clipped, everFocused, focused))" in fields)
         // Measured against the font scale, not against a character count: `measurer` is remembered
         // with the density and the font resolver, so naming it as a key is what re-measures when the
         // user changes their system text size — the case shots/124 was captured in.

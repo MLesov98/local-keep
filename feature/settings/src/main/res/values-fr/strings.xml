@@ -63,7 +63,7 @@
     <string name="settings_password_title">Modifier le mot de passe principal</string>
     <string name="settings_password_summary">Nécessite votre mot de passe actuel</string>
     <!-- SECURITY-COPY: tier B -->
-    <string name="settings_password_body">Ceci remplace la clé qui protège votre coffre. Votre Kit de récupération existant cesse de fonctionner\u00a0: créez-en un nouveau ensuite, et le déverrouillage biométrique devra être réinscrit.</string>
+    <string name="settings_password_body">Ceci remplace la clé qui protège votre coffre. Votre Kit de récupération existant cesse de fonctionner\u00a0: créez-en un nouveau ensuite, et le déverrouillage biométrique devra être configuré à nouveau.</string>
     <string name="settings_password_forgot_cta">J\'ai oublié mon mot de passe principal</string>
     <string name="settings_password_current_cta">Je connais mon mot de passe actuel</string>
     <string name="settings_password_kit_label">Mots du Kit de récupération</string>
@@ -136,7 +136,7 @@
     <string name="settings_autofill_service_summary_off">Désactivé — appuyer pour choisir LocalKeep</string>
     <string name="settings_autofill_inline_title">Suggestions intégrées</string>
     <string name="settings_autofill_inline_summary">Les identifiants enregistrés apparaissent dans la barre de suggestions de votre clavier</string>
-    <string name="settings_autofill_inline_summary_off">Désactivé tant que LocalKeep n\'est pas votre service de saisie automatique</string>
+    <string name="settings_autofill_inline_summary_off">Désactivé tant que LocalKeep n\'est pas votre service de remplissage automatique</string>
     <string name="settings_autofill_inline_body">Lorsque le remplissage automatique est activé et que votre clavier prend en charge les suggestions intégrées, LocalKeep propose les identifiants correspondants dans la barre au-dessus des touches. Il n\'y a pas de commutateur\u00a0: c\'est votre clavier qui décide de les afficher.</string>
     <string name="settings_trusted_title">Applications de confiance</string>
     <string name="settings_trusted_summary">Sites que vous avez confirmés pour un navigateur</string>
@@ -289,7 +289,7 @@
     <string name="settings_message_biometric_disabled">Déverrouillage biométrique désactivé</string>
     <!-- Only for a failure nothing is known about. -->
     <string name="settings_error_generic">Cela n\'a pas fonctionné. Réessayez.</string>
-    <string name="settings_error_kdf_needs_more_memory">Les paramètres de chiffrement de ce coffre nécessitent plus de mémoire que ce que cet appareil accorde à l\'application lorsqu\'elle est ouverte. Rien n\'a été modifié. Sur un téléphone avec plus de mémoire, réduisez-les sous Paramètres › Sauvegarde — après cela, cela fonctionnera aussi ici.</string>
+    <string name="settings_error_kdf_needs_more_memory">Les paramètres de chiffrement de ce coffre nécessitent plus de mémoire que ce que cet appareil accorde à l\'application lorsqu\'elle est ouverte. Rien n\'a été modifié. Sur un téléphone avec plus de mémoire, réduisez-les sous Paramètres › Coffre et sauvegarde — après cela, cela fonctionnera aussi ici.</string>
     <!-- SECURITY-COPY: tier F. The throttle shared with unlock. -->
     <plurals name="settings_error_retry_after">
         <item quantity="one">Trop de tentatives. Réessayez dans %1$d seconde.</item>

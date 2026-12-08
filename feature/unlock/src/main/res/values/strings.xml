@@ -205,7 +205,7 @@
          That marker tagged only the first of them, so the siblings it named were never
          covered; each carries its own now. -->
     <!-- SECURITY-COPY: tier C -->
-    <string name="unlock_error_needs_more_memory">This vault needs more memory than this device allows an app. Your password is fine. Open it on a phone with more memory, then lower its encryption settings under Settings › Backup — after that it opens here too.</string>
+    <string name="unlock_error_needs_more_memory">This vault needs more memory than this device allows an app. Your password is fine. Open it on a phone with more memory, then lower its encryption settings under Settings › Vault &amp; Backup — after that it opens here too.</string>
     <!-- Shown when the derivation ran out of heap but this vault's cost is within the portable
          ceiling, i.e. it fits this device and the *process* was full. Distinct from
          unlock_error_needs_more_memory, which sends the user to another phone — advice that is

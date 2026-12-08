@@ -64,11 +64,11 @@
     <string name="onboarding_biometric_enabled_notice">Biometrisches Entsperren aktiviert. Ihr Master-Passwort funktioniert weiterhin.</string>
     <string name="onboarding_biometric_enable_failed">Biometrisches Entsperren wurde nicht aktiviert. Sie können es später in den Einstellungen einschalten.</string>
     <string name="onboarding_biometric_skip_no_lock">Biometrisches Entsperren benötigt eine Geräte-Bildschirmsperre. Fügen Sie in den Systemeinstellungen eine PIN, ein Muster oder ein Passwort hinzu und aktivieren Sie es dann in den Einstellungen von LocalKeep.</string>
-    <string name="onboarding_biometric_skip_no_sensor">Dieses Gerät hat keinen starken biometrischen Sensor registriert, daher ist biometrisches Entsperren nicht verfügbar. Ihr Master-Passwort funktioniert weiterhin.</string>
+    <string name="onboarding_biometric_skip_no_sensor">Dieses Gerät hat keinen biometrischen Sensor registriert, daher ist biometrisches Entsperren nicht verfügbar. Ihr Master-Passwort funktioniert weiterhin.</string>
 
     <!-- Recovery Kit step, embedded in first-run onboarding. All SECURITY-COPY: tier B. -->
     <string name="onboarding_recovery_title">Ihr Wiederherstellungskit</string>
-    <string name="onboarding_recovery_body">Diese 24 Wörter sind der einzige Weg zurück in Ihren Tresor, falls Sie Ihr Master-Passwort vergessen — es kann nicht zurückgesetzt werden, weil niemand außer Ihnen den Schlüssel besitzt, der ihn öffnet.\n\nJeder mit diesen Wörtern kann den echten Tresor öffnen.</string>
+    <string name="onboarding_recovery_body">Diese 24 Wörter sind der einzige Weg zurück in Ihren Tresor, falls Sie Ihr Master-Passwort vergessen — es kann nicht zurückgesetzt werden, weil niemand außer Ihnen den Schlüssel besitzt, der ihn öffnet.\n\nJeder mit diesen Wörtern kann Ihren Tresor öffnen.</string>
     <!-- Accessibility label for the Continue button while it is disabled, since a screen reader
          gets neither the visual dimming nor the adjacency to the consent row above it. -->
     <string name="onboarding_recovery_continue_disabled_label">Weiter, verfügbar sobald Sie Ihr Wiederherstellungskit speichern</string>
@@ -94,7 +94,7 @@
     <string name="onboarding_recovery_pdf_title">LocalKeep Wiederherstellungskit</string>
     <string name="onboarding_recovery_pdf_warning_line1">Diese 24 Wörter sind der EINZIGE Weg zurück in Ihren Tresor, falls Sie Ihr Master-Passwort vergessen.</string>
     <string name="onboarding_recovery_pdf_warning_line2">LocalKeep kann es nicht für Sie zurücksetzen — nur Sie halten den Schlüssel, der es öffnet, und LocalKeep hat keinen Server, an den Ihr Tresor gesendet werden könnte.</string>
-    <string name="onboarding_recovery_pdf_warning_line3">Jeder, der diese Wörter besitzt, kann Ihren echten Tresor öffnen. Verwahren Sie diese Seite wie Bargeld.</string>
+    <string name="onboarding_recovery_pdf_warning_line3">Jeder, der diese Wörter besitzt, kann Ihren Tresor öffnen. Verwahren Sie diese Seite wie Bargeld.</string>
     <!-- %1$s is today's date, ISO-formatted. -->
     <string name="onboarding_recovery_pdf_footer">Generiert %1$s · bewahren Sie dies auf Papier, offline, an einem Ort auf, den nur Sie erreichen können.</string>
 
@@ -151,7 +151,7 @@
     <string name="onboarding_recoverykit_gate_biometric_subtitle">Bestätigen Sie, um ein Wiederherstellungskit zu erstellen</string>
     <string name="onboarding_recoverykit_gate_submit">Weiter</string>
     <string name="onboarding_recoverykit_gate_error_password">Das ist nicht das Passwort dieses Tresors.</string>
-    <string name="onboarding_recoverykit_gate_error_memory">Die Verschlüsselungseinstellungen dieses Tresors benötigen mehr Arbeitsspeicher, als dieses Gerät der geöffneten App gibt. Nichts wurde geändert. Senken Sie sie auf einem Telefon mit mehr Arbeitsspeicher unter Einstellungen › Sicherung — danach funktioniert es auch hier.</string>
+    <string name="onboarding_recoverykit_gate_error_memory">Die Verschlüsselungseinstellungen dieses Tresors benötigen mehr Arbeitsspeicher, als dieses Gerät der geöffneten App gibt. Nichts wurde geändert. Senken Sie sie auf einem Telefon mit mehr Arbeitsspeicher unter Einstellungen › Tresor &amp; Sicherung — danach funktioniert es auch hier.</string>
     <string name="onboarding_recoverykit_gate_error_session_ended">Der Tresor wurde gesperrt, bevor das abgeschlossen war. Entsperren Sie ihn und versuchen Sie es erneut.</string>
     <plurals name="onboarding_recoverykit_gate_error_throttled">
         <item quantity="one">Zu viele Versuche. Versuchen Sie es in %1$d Sekunde erneut.</item>

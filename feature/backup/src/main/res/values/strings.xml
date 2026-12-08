@@ -283,5 +283,5 @@
     <!-- A key derivation that runs inside the open app (duress setup, master-password change, KDF
          re-wrap) ran out of heap. Named rather than generic: "try again" reproduces it. The remedy
          mirrors unlock_error_needs_more_memory in feature/unlock. Carries no tier. -->
-    <string name="backup_error_kdf_needs_more_memory">This vault\'s encryption settings need more memory than this device gives the app while it is open. Nothing was changed. On a phone with more memory, lower them under Settings › Backup — after that this works here too.</string>
+    <string name="backup_error_kdf_needs_more_memory">This vault\'s encryption settings need more memory than this device gives the app while it is open. Nothing was changed. On a phone with more memory, lower them under Settings › Vault &amp; Backup — after that this works here too.</string>
 </resources>

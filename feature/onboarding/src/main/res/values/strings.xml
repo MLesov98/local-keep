@@ -77,7 +77,7 @@
     <string name="onboarding_biometric_enabled_notice">Biometric unlock enabled. Your master password still works.</string>
     <string name="onboarding_biometric_enable_failed">Biometric unlock wasn\'t enabled. You can turn it on later in Settings.</string>
     <string name="onboarding_biometric_skip_no_lock">Biometric unlock needs a device screen lock. Add a PIN, pattern, or password in system settings, then enable it from LocalKeep\'s settings.</string>
-    <string name="onboarding_biometric_skip_no_sensor">This device has no strong biometric sensor enrolled, so biometric unlock isn\'t available. Your master password still works.</string>
+    <string name="onboarding_biometric_skip_no_sensor">This device has no biometric sensor enrolled, so biometric unlock isn\'t available. Your master password still works.</string>
 
     <!-- Recovery Kit step, embedded in first-run onboarding. -->
     <!-- SECURITY-COPY: tier B -->
@@ -85,7 +85,7 @@
     <!-- Criterion 1 and 3: it is the sentence that says the 24 words are the only way back in, and
          that the master password cannot be reset. -->
     <!-- SECURITY-COPY: tier B -->
-    <string name="onboarding_recovery_body">These 24 words are the only way back into your vault if you forget your master password — it cannot be reset, because nobody but you holds the key that opens it.\n\nAnyone with these words can open the real vault.</string>
+    <string name="onboarding_recovery_body">These 24 words are the only way back into your vault if you forget your master password — it cannot be reset, because nobody but you holds the key that opens it.\n\nAnyone with these words can open your vault.</string>
     <!-- Accessibility label for the Continue button while it is disabled, since a screen reader
          gets neither the visual dimming nor the adjacency to the consent row above it. -->
     <!-- Spoken reasons for the dimmed Continue on the master-password step. Screen readers get
@@ -148,7 +148,7 @@
          anywhere", false on a default install. -->
     <!-- SECURITY-COPY: tier G -->
     <string name="onboarding_recovery_pdf_warning_line2">LocalKeep cannot reset it for you — nobody but you holds the key that opens it, and LocalKeep has no server to send your vault to.</string>
-    <string name="onboarding_recovery_pdf_warning_line3">Anyone who holds these words can open your real vault. Store this page like cash.</string>
+    <string name="onboarding_recovery_pdf_warning_line3">Anyone who holds these words can open your vault. Store this page like cash.</string>
     <!-- %1$s is today's date, ISO-formatted. -->
     <string name="onboarding_recovery_pdf_footer">Generated %1$s · keep this on paper, offline, somewhere only you can reach.</string>
 
@@ -226,7 +226,7 @@
     <string name="onboarding_recoverykit_gate_error_password">That is not this vault\'s password.</string>
     <!-- The gate's key derivation ran out of heap beside the open UI. Same copy as
          settings_error_kdf_needs_more_memory. Carries no tier. -->
-    <string name="onboarding_recoverykit_gate_error_memory">This vault\'s encryption settings need more memory than this device gives the app while it is open. Nothing was changed. On a phone with more memory, lower them under Settings › Backup — after that this works here too.</string>
+    <string name="onboarding_recoverykit_gate_error_memory">This vault\'s encryption settings need more memory than this device gives the app while it is open. Nothing was changed. On a phone with more memory, lower them under Settings › Vault &amp; Backup — after that this works here too.</string>
     <string name="onboarding_recoverykit_gate_error_session_ended">The vault locked before that finished. Unlock it and try again.</string>
     <!-- How long until the gate's shared throttle (VaultLockManager, also used by unlock and the
          master-password change) allows another attempt. -->

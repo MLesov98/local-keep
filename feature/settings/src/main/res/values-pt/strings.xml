@@ -289,7 +289,7 @@
     <string name="settings_message_biometric_disabled">Desbloqueio biométrico desativado</string>
     <!-- Only for a failure nothing is known about. -->
     <string name="settings_error_generic">Isso não funcionou. Tente novamente.</string>
-    <string name="settings_error_kdf_needs_more_memory">As configurações de criptografia deste cofre precisam de mais memória do que este dispositivo dá ao aplicativo enquanto ele está aberto. Nada foi alterado. Em um telefone com mais memória, reduza-as em Configurações › Backup — depois disso, isso funcionará aqui também.</string>
+    <string name="settings_error_kdf_needs_more_memory">As configurações de criptografia deste cofre precisam de mais memória do que este dispositivo dá ao aplicativo enquanto ele está aberto. Nada foi alterado. Em um telefone com mais memória, reduza-as em Configurações › Cofre e backup — depois disso, isso funcionará aqui também.</string>
     <!-- SECURITY-COPY: tier F. The throttle shared with unlock. -->
     <plurals name="settings_error_retry_after">
         <item quantity="one">Muitas tentativas. Tente novamente em %1$d segundo.</item>

@@ -2370,13 +2370,17 @@ class VaultLockManager(
                     encKey,
                     regionIndex = 1,
                 )
-                AtomicVaultWriter.write(context, spliced)
+                AtomicVaultWriter.writeReportingReplace(context, spliced)
             } catch (_: VaultSchemaTooNewException) {
                 // The decoy region fully decodes here (unlike the real path's AEAD-only check
                 // below), so a decoy payload stamped with a schema this build predates is reachable
                 // and must not fall into the blanket CORRUPT below — same reasoning as the header
                 // catch above, scoped to the one branch that decodes far enough to see it.
                 return@withLock RestoreOutcome.NEWER_VERSION
+            } catch (_: VaultFileReplacedException) {
+                // The splice is already what the loader reads, so the restore took effect even though
+                // the write failed after it. Falls through to the lock and OK below, for the same
+                // reason as the whole-file path (2026-11-14).
             } catch (_: Exception) {
                 return@withLock RestoreOutcome.CORRUPT
             } finally {
@@ -2423,9 +2427,22 @@ class VaultLockManager(
             VaultFileCodec.recoveryWrappedDek(current.value)
         }
         val restoredKit = runCatching { VaultFileCodec.recoveryWrappedDek(fileBytes) }
-        AtomicVaultWriter.write(context, fileBytes)
         val sameKit = previousKit.isSuccess && restoredKit.isSuccess &&
             previousKit.getOrNull() == restoredKit.getOrNull()
+        try {
+            AtomicVaultWriter.writeReportingReplace(context, fileBytes)
+        } catch (_: VaultFileReplacedException) {
+            // The write failed after `vault.enc` had been moved aside. The loader's next candidate
+            // is the restored `.tmp`, so the disk already reads as the restore, while this session
+            // still holds the vault it replaced -- and the next save used to write that back,
+            // undoing the restore without a word. So this is a restore that took effect: it falls
+            // through to the success path, which reconciles the kit flag against the container that
+            // will open, locks so nothing can save the stale copy, and answers OK, so each caller
+            // says what is true -- the "restored" notice after the next unlock, the pre-unlock
+            // screen's "Vault restored" (owner's decision and follow-up, 2026-11-14). A failure before
+            // the rename changed nothing on disk; that one still escapes and leaves the session as it
+            // was.
+        }
         if (!sameKit) {
             LocalKeepSettings.forgetRecoveryKitSaved(context)
         }
